@@ -6,8 +6,17 @@
     <description>Recent content in Posts on Mein Tagebuch</description>
     <generator>Hugo</generator>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:39:43 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:02:23 +0100</lastBuildDate>
     <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neuer Eintrag</title>
+      <link>http://localhost:1313/posts/neuer-eintrag/</link>
+      <pubDate>Tue, 08 Dec 2026 21:02:23 +0100</pubDate>
+      <guid>http://localhost:1313/posts/neuer-eintrag/</guid>
+      <description>&lt;h1 id=&#34;dies-ist-der-zweite-eintrag&#34;&gt;Dies ist der zweite Eintrag&lt;/h1&gt;
+&lt;p&gt;(leider auch nur ein Test)&lt;/p&gt;
+&lt;p&gt;Trotzdem cool!&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Mein Erster Beitrag</title>
       <link>http://localhost:1313/posts/mein-erster-beitrag/</link>
