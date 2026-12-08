@@ -1,13 +1,13 @@
 mainSections   = ["post"]
 rssFullContent = true
-favicon        = "assets/favicon.png"
+favicon        = "favicon.png"
 
 [footer]
     since = 2026
 
 [sidebar]
     emoji    = "🌀"
-    avatar   = "assets/logo.png"
+    avatar   = "logo.png"
 
 [article]
     [article.license]
