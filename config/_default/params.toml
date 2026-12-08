@@ -6,7 +6,7 @@ favicon        = "favicon.png"
     since = 2026
 
 [sidebar]
-    emoji    = "🌀"
+    emoji    = "✏️"
     avatar   = "logo.png"
 
 [article]

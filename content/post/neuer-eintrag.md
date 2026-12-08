@@ -8,3 +8,5 @@ title = 'Neuer Eintrag'
 (leider auch nur ein Test)
 
 Trotzdem cool!
+
+![](C:\\Users\\User\\AppData\\Roaming\\marktext\\images\\6eb00398984c5e8b987fc62b9018478b33b9e2d0.png)
