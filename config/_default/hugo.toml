@@ -1,0 +1,13 @@
+baseURL                = "https://skylla1309.github.io/abyssal_vortex/"
+locale                 = "de-de"
+title                  = "Abyssal Vortex"
+theme                  = "hugo-theme-stack"
+defaultContentLanguage = "de"
+hasCJKLanguage         = false
+
+[pagination]
+    pagerSize = 10
+
+[permalinks]
+    post = "/p/:slug/"
+    page = "/:slug/"

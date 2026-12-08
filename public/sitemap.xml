@@ -5,16 +5,29 @@
     <loc>http://localhost:1313/abyssal_vortex/</loc>
     <lastmod>2026-12-08T21:02:23+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/abyssal_vortex/posts/neuer-eintrag/</loc>
+    <loc>http://localhost:1313/abyssal_vortex/p/neuer-eintrag/</loc>
     <lastmod>2026-12-08T21:02:23+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/abyssal_vortex/posts/</loc>
+    <loc>http://localhost:1313/abyssal_vortex/post/</loc>
     <lastmod>2026-12-08T21:02:23+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/abyssal_vortex/posts/mein-erster-beitrag/</loc>
+    <loc>http://localhost:1313/abyssal_vortex/p/mein-erster-beitrag/</loc>
     <lastmod>2026-12-08T20:39:43+01:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/abyssal_vortex/about/</loc>
+    <lastmod>2026-01-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/abyssal_vortex/page/</loc>
+    <lastmod>2026-01-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/abyssal_vortex/archives/</loc>
+    <lastmod>2019-05-28T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/abyssal_vortex/categories/</loc>
+  </url><url>
+    <loc>http://localhost:1313/abyssal_vortex/links/</loc>
+  </url><url>
+    <loc>http://localhost:1313/abyssal_vortex/search/</loc>
   </url><url>
     <loc>http://localhost:1313/abyssal_vortex/tags/</loc>
   </url>

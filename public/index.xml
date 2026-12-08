@@ -1,30 +1,21 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
-  <channel>
-    <title>abyssal-vortex-blog</title>
-    <link>http://localhost:1313/abyssal_vortex/</link>
-    <description>Recent content on abyssal-vortex-blog</description>
-    <generator>Hugo</generator>
-    <language>de-DE</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:02:23 +0100</lastBuildDate>
-    <atom:link href="http://localhost:1313/abyssal_vortex/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Neuer Eintrag</title>
-      <link>http://localhost:1313/abyssal_vortex/posts/neuer-eintrag/</link>
-      <pubDate>Tue, 08 Dec 2026 21:02:23 +0100</pubDate>
-      <guid>http://localhost:1313/abyssal_vortex/posts/neuer-eintrag/</guid>
-      <description>&lt;h1 id=&#34;dies-ist-der-zweite-eintrag&#34;&gt;Dies ist der zweite Eintrag&lt;/h1&gt;
-&lt;p&gt;(leider auch nur ein Test)&lt;/p&gt;
-&lt;p&gt;Trotzdem cool!&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mein Erster Beitrag</title>
-      <link>http://localhost:1313/abyssal_vortex/posts/mein-erster-beitrag/</link>
-      <pubDate>Tue, 08 Dec 2026 20:39:43 +0100</pubDate>
-      <guid>http://localhost:1313/abyssal_vortex/posts/mein-erster-beitrag/</guid>
-      <description>&lt;p&gt;Hallo Welt!&lt;/p&gt;
-&lt;p&gt;Markdown ist einfach: &lt;strong&gt;fett&lt;/strong&gt; &lt;em&gt;kursiv&lt;/em&gt; &lt;a href=&#34;https://google.de&#34;&gt;Links&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Alles funktioniert so, wie man es erwartet!&lt;/p&gt;</description>
-    </item>
-  </channel>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Abyssal Vortex</title>
+        <link>http://localhost:1313/abyssal_vortex/</link>
+        <description>Recent content on Abyssal Vortex</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>de-de</language>
+        <lastBuildDate>Tue, 08 Dec 2026 21:02:23 +0100</lastBuildDate><atom:link href="http://localhost:1313/abyssal_vortex/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>Neuer Eintrag</title>
+            <link>http://localhost:1313/abyssal_vortex/p/neuer-eintrag/</link>
+            <pubDate>Tue, 08 Dec 2026 21:02:23 +0100</pubDate>
+            <guid>http://localhost:1313/abyssal_vortex/p/neuer-eintrag/</guid>
+            <description>&lt;h1 id=&#34;dies-ist-der-zweite-eintrag&#34;&gt;Dies ist der zweite Eintrag&#xD;&#xA;&lt;/h1&gt;&lt;p&gt;(leider auch nur ein Test)&lt;/p&gt;&#xA;&lt;p&gt;Trotzdem cool!&lt;/p&gt;&#xA;</description>
+        </item><item>
+            <title>Mein Erster Beitrag</title>
+            <link>http://localhost:1313/abyssal_vortex/p/mein-erster-beitrag/</link>
+            <pubDate>Tue, 08 Dec 2026 20:39:43 +0100</pubDate>
+            <guid>http://localhost:1313/abyssal_vortex/p/mein-erster-beitrag/</guid>
+            <description>&lt;p&gt;Hallo Welt!&lt;/p&gt;&#xA;&lt;p&gt;Markdown ist einfach: &lt;strong&gt;fett&lt;/strong&gt; &lt;em&gt;kursiv&lt;/em&gt; &lt;a class=&#34;link&#34; href=&#34;https://google.de&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xD;&#xA;    &gt;Links&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Alles funktioniert so, wie man es erwartet!&lt;/p&gt;&#xA;</description>
+        </item></channel>
 </rss>

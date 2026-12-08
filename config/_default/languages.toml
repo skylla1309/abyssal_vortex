@@ -1,0 +1,7 @@
+[de]
+    label  = "Deutsch"
+    title  = "Abyssal Vortex"
+    weight = 1
+
+    [de.params.sidebar]
+        subtitle = "Gedanken und Notizen"
