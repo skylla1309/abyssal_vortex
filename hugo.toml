@@ -1,6 +1,6 @@
-baseURL = 'https://deine-domain.de/'
+baseURL = 'https://skylla1309.github.io/abyssal_vortex/'
 languageCode = 'de-DE'
-title = 'Mein Tagebuch'
+title = 'abyssal-vortex-blog'
 theme = 'PaperMod'
 
 [params]
