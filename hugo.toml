@@ -1,0 +1,7 @@
+baseURL = 'https://deine-domain.de/'
+languageCode = 'de-DE'
+title = 'Mein Tagebuch'
+theme = 'PaperMod'
+
+[params]
+  description = 'Gedanken und Notizen'
